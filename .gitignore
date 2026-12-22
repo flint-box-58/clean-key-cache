@@ -1,0 +1,6 @@
+# flint-box-58 local ignores (8627c7)
+node_modules/
+dist/
+*.tsbuildinfo
+.env.local
+.turbo/
